@@ -1,0 +1,14 @@
+Query: Jason Lines
+
+Ranking: 1 || URL: samuel-tetteh.html || Score: 0.0014127840780455946 
+Ranking: 2 || URL: james-parslow-williams.html || Score: 0.0012280876482424832 
+Ranking: 3 || URL: daryl-scott.html || Score: 0.0011870555366397708 
+Ranking: 4 || URL: kevan-williams.html || Score: 0.0009807060954483767 
+Ranking: 5 || URL: jonathan-wilson-2.html || Score: 0.0009380700477621348 
+Ranking: 6 || URL: andrew-vassallo.html || Score: 0.0009170337971197047 
+Ranking: 7 || URL: james-cornford.html || Score: 0.0009144089919390057 
+Ranking: 8 || URL: david-loseby.html || Score: 0.0008690642824544007 
+Ranking: 9 || URL: rita-ramos.html || Score: 0.000847596765808471 
+Ranking: 10 || URL: david-savage.html || Score: 0.0008163047631766544 
+
+855 results found in 0.3142857551574707 seconds

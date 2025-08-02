@@ -1,0 +1,14 @@
+Query: EmMA!')? Marks School of Pharmacy
+
+Ranking: 1 || URL: catherine-heywood.html || Score: 0.01997824586304692 
+Ranking: 2 || URL: emma-marks.html || Score: 0.012796443671299054 
+Ranking: 3 || URL: harpreet-bassi.html || Score: 0.012492210369325723 
+Ranking: 4 || URL: esther-priyadharshini.html || Score: 0.010265915696161051 
+Ranking: 5 || URL: peter-belton.html || Score: 0.009399969749866432 
+Ranking: 6 || URL: lindsay-morgan.html || Score: 0.008533990294480558 
+Ranking: 7 || URL: emma-english.html || Score: 0.0075343116732034384 
+Ranking: 8 || URL: christopher-hamilton.html || Score: 0.0073618958237263755 
+Ranking: 9 || URL: m-dalyan-eldaly.html || Score: 0.006623365540127626 
+Ranking: 10 || URL: yogesh-jayant-bhalerao.html || Score: 0.006534509127738983 
+
+4373 results found in 0.9458587169647217 seconds

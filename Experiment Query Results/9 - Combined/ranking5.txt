@@ -1,0 +1,14 @@
+Query: Computer Science
+
+Ranking: 1 || URL: debbie-taylor.html || Score: 0.006821728390613668 
+Ranking: 2 || URL: franky-rogers.html || Score: 0.005834594454142111 
+Ranking: 3 || URL: catherine-ives-keeler.html || Score: 0.0037821138535915114 
+Ranking: 4 || URL: ken-farquhar.html || Score: 0.0031461592769837245 
+Ranking: 5 || URL: oli-buckley.html || Score: 0.00311592393435601 
+Ranking: 6 || URL: andy-day.html || Score: 0.003109388067849865 
+Ranking: 7 || URL: duncan-bell.html || Score: 0.003039384822824191 
+Ranking: 8 || URL: robin-forrest.html || Score: 0.0029673266973699493 
+Ranking: 9 || URL: mostafa-al-ghamdi.html || Score: 0.0029178430468584267 
+Ranking: 10 || URL: james-mapp.html || Score: 0.0029100456089140216 
+
+2088 results found in 0.5154678821563721 seconds

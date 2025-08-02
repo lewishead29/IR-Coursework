@@ -1,0 +1,14 @@
+Query: Computer Science
+
+Ranking: 1 || URL: debbie-taylor.html || Score: 0.005796478425347109 
+Ranking: 2 || URL: robert-blair.html || Score: 0.004492568986538315 
+Ranking: 3 || URL: niklas-henderson.html || Score: 0.0036638138768025695 
+Ranking: 4 || URL: sayed-h-kadhem.html || Score: 0.003590290658530723 
+Ranking: 5 || URL: emrah-tomur.html || Score: 0.0035714754744427956 
+Ranking: 6 || URL: daniel-paredes-soto.html || Score: 0.0035604611958881334 
+Ranking: 7 || URL: catherine-ives-keeler.html || Score: 0.0032830759343222414 
+Ranking: 8 || URL: andy-day.html || Score: 0.0030168095315290283 
+Ranking: 9 || URL: james-mapp.html || Score: 0.0028872847863716023 
+Ranking: 10 || URL: robin-forrest.html || Score: 0.0028439739903527504 
+
+2041 results found in 0.4734306335449219 seconds

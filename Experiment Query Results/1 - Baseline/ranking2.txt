@@ -1,0 +1,14 @@
+Query: Biology
+
+Ranking: 1 || URL: gabriella-kelemen.html || Score: 0.0011436092643582296 
+Ranking: 2 || URL: andrea-m%C3%BCnsterberg.html || Score: 0.0011106266690796122 
+Ranking: 3 || URL: franky-rogers.html || Score: 0.0011088614002383026 
+Ranking: 4 || URL: grant-wheeler.html || Score: 0.0010903981567060314 
+Ranking: 5 || URL: helen-james.html || Score: 0.0010773532455562293 
+Ranking: 6 || URL: rita-ramos.html || Score: 0.0010589384666004694 
+Ranking: 7 || URL: tamas-dalmay.html || Score: 0.00104654981204644 
+Ranking: 8 || URL: camilla-molinari.html || Score: 0.0010440135481083544 
+Ranking: 9 || URL: carl-harrington.html || Score: 0.001016220150689721 
+Ranking: 10 || URL: lamia-kandil.html || Score: 0.000967123305380226 
+
+315 results found in 0.10909819602966309 seconds

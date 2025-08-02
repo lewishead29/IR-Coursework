@@ -1,0 +1,14 @@
+Query: Computer Science
+
+Ranking: 1 || URL: catherine-ives-keeler.html || Score: 0.003646726293479713 
+Ranking: 2 || URL: arthur-s-vanguard.html || Score: 0.003460963151193131 
+Ranking: 3 || URL: john-glauert.html || Score: 0.0031598451035150374 
+Ranking: 4 || URL: robin-forrest.html || Score: 0.0029273758536341593 
+Ranking: 5 || URL: oli-buckley.html || Score: 0.0026525381511762337 
+Ranking: 6 || URL: mostafa-al-ghamdi.html || Score: 0.00263755508782494 
+Ranking: 7 || URL: rudy-lapeer.html || Score: 0.002519362986082346 
+Ranking: 8 || URL: pavlo-ulianiuk.html || Score: 0.002365381487986674 
+Ranking: 9 || URL: sally-earl.html || Score: 0.0023485790318710344 
+Ranking: 10 || URL: debbie-taylor.html || Score: 0.0022538688986147104 
+
+934 results found in 0.32529544830322266 seconds

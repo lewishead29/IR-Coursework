@@ -1,0 +1,10 @@
+Query: Aaron
+
+Ranking: 1 || URL: aaron-clayton.html || Score: 0.008994177426172362 
+Ranking: 2 || URL: aaron-burgess.html || Score: 0.0035466870910364537 
+Ranking: 3 || URL: aaron-bostrom.html || Score: 0.0017309635066325283 
+Ranking: 4 || URL: tony-bagnall.html || Score: 0.00040269148929427946 
+Ranking: 5 || URL: victoria-carrington.html || Score: 0.0003362734561002007 
+Ranking: 6 || URL: tharin-blumenschein.html || Score: 0.0001605438604497211 
+
+6 results found in 0.0020020008087158203 seconds

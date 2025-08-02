@@ -1,0 +1,14 @@
+Query: Who teaches on the undergraduate program in LDC?
+
+Ranking: 1 || URL: james-gardiner.html || Score: 0.03344479270901771 
+Ranking: 2 || URL: sophie-butler.html || Score: 0.03240679891586226 
+Ranking: 3 || URL: tim-rowland.html || Score: 0.032061063353086755 
+Ranking: 4 || URL: kr-moorhead.html || Score: 0.029607974997078096 
+Ranking: 5 || URL: jenna-pitchford-hyde.html || Score: 0.02668866106428195 
+Ranking: 6 || URL: beccy-collings.html || Score: 0.02581369819373908 
+Ranking: 7 || URL: brett-mottram.html || Score: 0.023936575659583816 
+Ranking: 8 || URL: laura-london.html || Score: 0.02273248810446081 
+Ranking: 9 || URL: sophie-vauzour.html || Score: 0.022609520266488728 
+Ranking: 10 || URL: kaja-knudsen.html || Score: 0.022533017347606724 
+
+2601 results found in 0.8017277717590332 seconds

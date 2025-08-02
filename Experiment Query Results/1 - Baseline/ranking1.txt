@@ -1,0 +1,14 @@
+Query: Research
+
+Ranking: 1 || URL: jonathan-wilson-2.html || Score: 0.0011995502729224509 
+Ranking: 2 || URL: vicki-mcdermott-thompson.html || Score: 0.0010143635037609955 
+Ranking: 3 || URL: julia-sheldrake.html || Score: 0.000962889990629658 
+Ranking: 4 || URL: cleo-davies.html || Score: 0.0008492556741403431 
+Ranking: 5 || URL: tim-rowland.html || Score: 0.0008486599420693222 
+Ranking: 6 || URL: fiona-poland.html || Score: 0.000844077638866469 
+Ranking: 7 || URL: ana-in%C3%A9s-salvi.html || Score: 0.0007969016104268224 
+Ranking: 8 || URL: sofia-cumming.html || Score: 0.0007731530631521481 
+Ranking: 9 || URL: penelope-plowman.html || Score: 0.0007714803236724306 
+Ranking: 10 || URL: lisa-mcdaid.html || Score: 0.0007466855903410934 
+
+2730 results found in 0.6746134757995605 seconds

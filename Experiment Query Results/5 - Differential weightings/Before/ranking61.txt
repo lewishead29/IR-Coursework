@@ -1,0 +1,37 @@
+Query: Catherine Ives-Keeler
+
+Ranking: 1 || URL: catherine-ives-keeler.html || Score: 0.006702877809107794 
+Ranking: 2 || URL: catherine-pepper.html || Score: 0.002378092399827417 
+Ranking: 3 || URL: catherine-purse.html || Score: 0.002372695274481236 
+Ranking: 4 || URL: catherine-healy.html || Score: 0.0023724383224256332 
+Ranking: 5 || URL: catherine-wilson.html || Score: 0.002370775054839119 
+Ranking: 6 || URL: catherine-sayer.html || Score: 0.0023272269728568475 
+Ranking: 7 || URL: morten-hviid.html || Score: 0.0019102448193239643 
+Ranking: 8 || URL: catherine-heywood.html || Score: 0.0015329687576305048 
+Ranking: 9 || URL: hazel-mugo.html || Score: 0.0006623845086273926 
+Ranking: 10 || URL: catherine-tremlett.html || Score: 0.0004740062634348092 
+Ranking: 11 || URL: catherine-rowett.html || Score: 0.00045470023837811303 
+Ranking: 12 || URL: catherine-ford.html || Score: 0.000392789197032907 
+Ranking: 13 || URL: catherine-jere.html || Score: 0.00037094214651532117 
+Ranking: 14 || URL: kate-delves-yates.html || Score: 0.00035515247105334484 
+Ranking: 15 || URL: catherine-waddams.html || Score: 0.0002971226295763532 
+Ranking: 16 || URL: michael-harker.html || Score: 0.0002476032799323125 
+Ranking: 17 || URL: sarah-garland.html || Score: 0.0002408152711363712 
+Ranking: 18 || URL: chris-millora.html || Score: 0.00020771452147123038 
+Ranking: 19 || URL: catherine-locke.html || Score: 0.0002074692796211398 
+Ranking: 20 || URL: xia-wang.html || Score: 0.00020360793546556213 
+Ranking: 21 || URL: hussein-kassim.html || Score: 0.0001446174999778685 
+Ranking: 22 || URL: david-peters-corbett.html || Score: 0.00013501075510463298 
+Ranking: 23 || URL: derek-warren.html || Score: 0.00013274937014744602 
+Ranking: 24 || URL: annilee-game.html || Score: 0.0001312268533946433 
+Ranking: 25 || URL: stephen-davies.html || Score: 0.00012660944846814998 
+Ranking: 26 || URL: bruce-lyons.html || Score: 0.0001199803378090879 
+Ranking: 27 || URL: henry-sutton.html || Score: 0.00011916611000204525 
+Ranking: 28 || URL: jurgen-grotz.html || Score: 0.00011514858958808993 
+Ranking: 29 || URL: mark-tebboth.html || Score: 0.00010687724417476352 
+Ranking: 30 || URL: wenjia-wang.html || Score: 8.579986579951952e-05 
+Ranking: 31 || URL: laura-camfield.html || Score: 8.424455555158358e-05 
+Ranking: 32 || URL: francine-cheater.html || Score: 7.986440263298889e-05 
+Ranking: 33 || URL: anna-robinson-pant.html || Score: 6.935141030510912e-05 
+
+33 results found in 0.007006645202636719 seconds

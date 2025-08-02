@@ -1,0 +1,14 @@
+Query: Who teaches on the undergraduate program in LDC?
+
+Ranking: 1 || URL: robert-grant.html || Score: 0.0506735469499817 
+Ranking: 2 || URL: tim-rowland.html || Score: 0.03676092720700174 
+Ranking: 3 || URL: james-gardiner.html || Score: 0.030716722276997784 
+Ranking: 4 || URL: charles-barr.html || Score: 0.028436762350820734 
+Ranking: 5 || URL: nalini-boodhoo.html || Score: 0.027457347362663708 
+Ranking: 6 || URL: kr-moorhead.html || Score: 0.027108219651598698 
+Ranking: 7 || URL: brett-mottram.html || Score: 0.026876914488910934 
+Ranking: 8 || URL: karen-schaller.html || Score: 0.026625772055656426 
+Ranking: 9 || URL: neil-james.html || Score: 0.026260070669609788 
+Ranking: 10 || URL: sophie-vauzour.html || Score: 0.025991640313181255 
+
+1101 results found in 0.3933565616607666 seconds

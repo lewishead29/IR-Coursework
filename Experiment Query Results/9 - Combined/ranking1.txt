@@ -1,0 +1,14 @@
+Query: Research
+
+Ranking: 1 || URL: ana-in%C3%A9s-salvi.html || Score: 0.007612937072080315 
+Ranking: 2 || URL: tim-rowland.html || Score: 0.006743970287709218 
+Ranking: 3 || URL: penelope-plowman.html || Score: 0.006348677531846675 
+Ranking: 4 || URL: john-elliott.html || Score: 0.0059559518136106234 
+Ranking: 5 || URL: colin-murrell.html || Score: 0.005486146324183321 
+Ranking: 6 || URL: nigel-norris.html || Score: 0.005423496191473415 
+Ranking: 7 || URL: fahri-karakas.html || Score: 0.005418909598143696 
+Ranking: 8 || URL: barbara-richardson.html || Score: 0.004920473626164043 
+Ranking: 9 || URL: george-savva.html || Score: 0.004610767717007079 
+Ranking: 10 || URL: karen-schaller.html || Score: 0.004318630064377901 
+
+2738 results found in 0.846768856048584 seconds

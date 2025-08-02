@@ -1,0 +1,14 @@
+Query: Biology
+
+Ranking: 1 || URL: alec-hutchinson.html || Score: 0.0017025665532014228 
+Ranking: 2 || URL: eleanor-kent.html || Score: 0.0014811259985735919 
+Ranking: 3 || URL: ben-garrod.html || Score: 0.0011591686585920922 
+Ranking: 4 || URL: emma-raven.html || Score: 0.0011565051254143353 
+Ranking: 5 || URL: mabel-sydney.html || Score: 0.0011565051254143353 
+Ranking: 6 || URL: emily-phelps.html || Score: 0.0011565051254143353 
+Ranking: 7 || URL: joshua-burton.html || Score: 0.0011565051254143353 
+Ranking: 8 || URL: daniel-moye.html || Score: 0.0011565051254143353 
+Ranking: 9 || URL: katie-noble.html || Score: 0.0011565051254143353 
+Ranking: 10 || URL: keanu-walsham.html || Score: 0.0011565051254143353 
+
+829 results found in 0.18016314506530762 seconds

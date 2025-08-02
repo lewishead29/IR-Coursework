@@ -1,0 +1,14 @@
+Query: Jason Lines
+
+Ranking: 1 || URL: jason-lines.html || Score: 0.004185886897990067 
+Ranking: 2 || URL: jason-corner.html || Score: 0.0023444193524889685 
+Ranking: 3 || URL: tony-bagnall.html || Score: 0.0015612539058889956 
+Ranking: 4 || URL: rita-ramos.html || Score: 0.0013016613010646033 
+Ranking: 5 || URL: alison-bayton.html || Score: 0.0006784562615919632 
+Ranking: 6 || URL: adam-dawson.html || Score: 0.0005867290048676873 
+Ranking: 7 || URL: catherine-ives-keeler.html || Score: 0.0005861822949211738 
+Ranking: 8 || URL: will-vickers.html || Score: 0.0004647057072200834 
+Ranking: 9 || URL: oli-buckley.html || Score: 0.0004263744453765384 
+Ranking: 10 || URL: jason-crack.html || Score: 0.0004098091538250841 
+
+55 results found in 0.023020505905151367 seconds

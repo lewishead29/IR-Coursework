@@ -1,0 +1,14 @@
+Query: Epidemiology and Public Health
+
+Ranking: 1 || URL: veena-rodrigues.html || Score: 0.017802807262462066 
+Ranking: 2 || URL: ailsa-welch.html || Score: 0.017320815342432284 
+Ranking: 3 || URL: alice-dalton.html || Score: 0.01603833230678328 
+Ranking: 4 || URL: julia-hannewald.html || Score: 0.01488916803820104 
+Ranking: 5 || URL: francine-cheater.html || Score: 0.014850219011323443 
+Ranking: 6 || URL: richard-reading.html || Score: 0.014370548573446057 
+Ranking: 7 || URL: richard-holland.html || Score: 0.013523378598733721 
+Ranking: 8 || URL: nicholas-steel.html || Score: 0.012644122018462713 
+Ranking: 9 || URL: max-bachmann.html || Score: 0.012160869537228244 
+Ranking: 10 || URL: anuprita-shukla.html || Score: 0.011887907883877261 
+
+3048 results found in 0.7046396732330322 seconds

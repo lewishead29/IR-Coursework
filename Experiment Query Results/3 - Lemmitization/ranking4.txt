@@ -1,0 +1,14 @@
+Query: Oceanic Pollution
+
+Ranking: 1 || URL: abdullah-aleidan.html || Score: 0.002217481597011294 
+Ranking: 2 || URL: jennifer-graham.html || Score: 0.001052004780968624 
+Ranking: 3 || URL: stephen-dye.html || Score: 0.0009853536173554454 
+Ranking: 4 || URL: peter-brimblecombe.html || Score: 0.0008717996400803235 
+Ranking: 5 || URL: andrew-manning.html || Score: 0.000765554604654093 
+Ranking: 6 || URL: nathan-merchant.html || Score: 0.0006976463535620745 
+Ranking: 7 || URL: michelle-devlin.html || Score: 0.0006704087017019187 
+Ranking: 8 || URL: tim-jickells.html || Score: 0.0006250367813542534 
+Ranking: 9 || URL: brian-reid.html || Score: 0.0005970900793233131 
+Ranking: 10 || URL: xiang-weng.html || Score: 0.0005733576251076715 
+
+75 results found in 0.03503155708312988 seconds
